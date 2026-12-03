@@ -1,127 +1,262 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hi, I'm Luke Pacholski</title>
-    <link rel="stylesheet" href="css/reset.css">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/image-viewer.css">
-    <link rel="icon" href="images/favicon.png">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hello, I'm Luke Pacholski</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/image-viewer.css" />
+    <link rel="icon" href="images/favicon.png" />
     <script src="js/image-viewer.js"></script>
     <script src="js/face.js"></script>
   </head>
 
   <body>
     <div class="page">
-      <h1>Hi, I'm Luke Pacholski <img class="thumbs" src="images/thumbs-up.svg" />
-        <br/>I'm a UX designer &amp; front-end coder.
+      <h1>
+        Hello, I'm Luke Pacholski
+        <img class="thumbs" src="images/thumbs-up.svg" />
+        <br />I'm a designer, researcher, coder &amp; creative problem solver.
       </h1>
       <div class="about-me">
         <div title="Hello, this is me." class="bio-photo"></div>
         <p>
-          I love writing <strong>HTML</strong>, <strong>CSS</strong> and <strong>JS</strong> in service of fun, attractive and intuitive web experiences. I'm at my best when applying a mix of creative and technical skills to solve challenging problems with a small, focused team.
+          I love applying a mix of creative and technical skills to create fun,
+          attractive and intuitive experiences. I'm at my best when solving
+          challenging problems with small, focused, cross-functional teams. I
+          take ownership of projects from start to finish and like to move
+          quickly from idea to prototype to shipped product.
         </p>
         <p>
-          Those I've worked with say I'm great at giving feedback and my secret power is filing tons of QA issues in a single, devastating swoop.
-        </p>
-        <p>
-          You can <a target="_blank" href="mailto:luke.pacholski@gmail.com">email me</a>
-          or find me on <a href="https://github.com/flukeout">GitHub</a> &amp; <a href="https://twitter.com/flukeout">Twitter</a>.
+          You can
+          <a target="_blank" href="mailto:luke.pacholski@gmail.com">email me</a>
+          or find me on <a href="https://github.com/flukeout">GitHub</a>. You
+          can also
+          <a href="documents/Luke%20Pacholski%20-%20Resume.pdf" download
+            >download my resume</a
+          >.
         </p>
       </div>
+
+      <h2><span>Skills</span></h2>
+
+      <section class="skills">
+        <div class="skill">
+          <img class="skill-icon" src="images/icons/SVG/rapid.svg" alt="" />
+          <h3 class="title">Rapid Prototyping &amp; Front-End Dev</h3>
+          <p class="description">
+            Sketching ideas quickly, building interactive prototypes to test
+            them, then turning the winners into production code and shipping
+            them as real products.
+          </p>
+        </div>
+        <div class="skill">
+          <img class="skill-icon" src="images/icons/SVG/research.svg" alt="" />
+          <h3 class="title">User Research</h3>
+          <p class="description">
+            Leading discovery and usability research, both remote and in person,
+            then synthesizing findings into insights that shape product
+            direction and drive real improvements.
+          </p>
+        </div>
+        <div class="skill">
+          <img class="skill-icon" src="images/icons/SVG/design.svg" alt="" />
+          <h3 class="title">Visual Design &amp; Illustration</h3>
+          <p class="description">
+            Graphics, illustrations and PDFs that make complex ideas simple and
+            easy to grasp, backed by hands-on experience maintaining and
+            evolving design systems and brand guidelines.
+          </p>
+        </div>
+        <div class="skill">
+          <img class="skill-icon" src="images/icons/SVG/collaboration.svg" alt="" />
+          <h3 class="title">Cross-Team Collaboration</h3>
+          <p class="description">
+            Fluent in both design and engineering, I connect the two teams so we
+            agree on direction quickly. I communicate clearly and give
+            constructive feedback that helps everyone ship better work.
+          </p>
+        </div>
+      </section>
 
       <h2><span>Projects</span></h2>
 
       <section class="projects">
+        <div class="project internal">
+          <a
+            class="thumbnail activestate-component-catalog"
+            href="activestate-component-catalog.html"
+            title="Find out more about the ActiveState Component Catalog project"
+          >
+            <div class="nav-helper">
+              <span class="label">Find out more</span>
+            </div>
+          </a>
+          <h3 class="title">ActiveState Component Catalog</h3>
+          <span class="type">Work Project &middot; ActiveState</span>
+          <p class="description">
+            The next evolution of the ActiveState Platform: inspect components,
+            dependencies &amp; vulnerabilities in one place.
+          </p>
+          <div class="links">
+            <a href="activestate-component-catalog.html">Find out more</a>
+          </div>
+        </div>
 
         <div class="project internal">
-          <a href="thimble.html" class="thumbnail thimble" title="Find out more about the Thimble Code Editor project">
+          <a
+            href="thimble.html"
+            class="thumbnail thimble"
+            title="Find out more about the Thimble Code Editor project"
+          >
             <div class="nav-helper">
               <span class="label">Find out more</span>
             </div>
           </a>
           <h3 class="title">Thimble Code Editor</h3>
           <span class="type">Work Project &middot; Mozilla Foundation</span>
-          <p class="description">A web-based code editor for learners &amp; educators alike.</p>
+          <p class="description">
+            A web-based code editor for learners &amp; educators alike.
+          </p>
           <div class="links">
             <a href="thimble.html">Find out more</a>
           </div>
         </div>
 
         <div class="project external">
-          <a href="http://cssdiner.com/" class="thumbnail css-diner" target="_blank" title="Check out CSS Diner">
+          <a
+            href="https://cssdiner.com/"
+            class="thumbnail css-diner"
+            target="_blank"
+            title="Check out CSS Diner"
+          >
             <div class="nav-helper">
               <span class="label">Check it out</span>
             </div>
-          </a> 
+          </a>
           <h3 class="title">CSS Diner</h3>
           <span class="type">Personal Project</span>
-          <p class="description">A fun learning tool that has helped over 700,000 people brush up on CSS selectors.</p>
+          <p class="description">
+            A fun learning tool that has helped over 700,000 people brush up on
+            CSS selectors.
+          </p>
           <div class="links">
-            <a target="_blank" href="http://cssdiner.com/">Check it out</a> 
+            <a target="_blank" href="https://cssdiner.com/"
+              >Check it out</a
+            >
             <span class="divider">&middot;</span>
-            <a target="_blank" href="https://github.com/flukeout/css-diner">GitHub repo</a>
+            <a target="_blank" href="https://github.com/flukeout/css-diner"
+              >GitHub repo</a
+            >
           </div>
         </div>
 
         <div class="project external">
-          <a href="https://flobotron.itch.io/paddle-force" title="Check out Paddle Force" target="_blank" class="thumbnail paddle-force">
+          <a
+            target="_blank"
+            class="thumbnail image-catalog"
+            href="https://catalog.activestate.com/"
+            title="Check out the ActiveState Image Catalog"
+          >
+            <div class="nav-helper">
+              <span class="label">Check it out</span>
+            </div>
+          </a>
+          <h3 class="title">Secure Image Catalog</h3>
+          <span class="type">Work Project &middot; ActiveState</span>
+          <p class="description">
+            A lightweight portal to explore, compare and test secure container
+            images offered by ActiveState.
+          </p>
+          <div class="links">
+            <a target="_blank" href="https://catalog.activestate.com/">
+              Check it out
+            </a>
+          </div>
+        </div>
+
+        <div class="project external">
+          <a
+            href="https://flobotron.itch.io/paddle-force"
+            title="Check out Paddle Force"
+            target="_blank"
+            class="thumbnail paddle-force"
+          >
             <div class="nav-helper">
               <span class="label">Check it out</span>
             </div>
           </a>
           <h3 class="title">Paddle Force</h3>
           <span class="type">Personal Project &middot; Collaboration</span>
-          <p class="description">A fast-paced browser game with gamepad support. Uses an open-source 2D physics engine to power DOM-based visuals.</p>
+          <p class="description">
+            A fast-paced browser game with gamepad support. Uses an open-source
+            2D physics engine to power DOM-based visuals.
+          </p>
           <div class="links">
-            <a target="_blank" href="https://flobotron.itch.io/paddle-force">Check it out</a>
+            <a target="_blank" href="https://flobotron.itch.io/paddle-force"
+              >Check it out</a
+            >
             <span class="divider">&middot;</span>
-            <a target="_blank" href="https://www.youtube.com/watch?v=it_0RYxf3OE">Watch someone else play</a>
+            <a
+              target="_blank"
+              href="https://www.youtube.com/watch?v=it_0RYxf3OE"
+              >Watch someone else play</a
+            >
           </div>
         </div>
 
-        <div class="project internal">
-          <a href="onscreen.html" class="thumbnail onscreen" title="Find out more about the OnScreen project">
+        <div class="project external">
+          <a
+            class="thumbnail polypal"
+            target="_blank"
+            href="https://flukeout.github.io/PolyPal/"
+            title="Check out PolyPal"
+          >
             <div class="nav-helper">
-              <span class="label">Find out more</span>
+              <span class="label">Check it out</span>
             </div>
           </a>
-          <h3 class="title">OnScreen</h3>
-          <span class="type">Work Project &middot; Vibes Media</span>
-          <p class="description">Web-based interactive slideshow builder and player for use in venues and on TV.</p>
-          <div class="links">
-            <a href="onscreen.html">Find out more</a>
-          </div>
-        </div>
-
-        <div class="project external">
-          <a class="thumbnail polypal" target="_blank" href="https://flukeout.github.io/PolyPal/" title="Check out PolyPal">
-            <div class="nav-helper">
-                <span class="label">Check it out</span>
-            </div>
-          </a> 
           <h3 class="title">PolyPal</h3>
           <span class="type">Personal Project &middot; Prototype</span>
-          <p class="description">A web-based 2D art program for make low-poly style SVG illustrations.</p>
+          <p class="description">
+            A web-based 2D art program for making low-poly style SVG
+            illustrations.
+          </p>
           <div class="links">
-            <a target="_blank" href="https://flukeout.github.io/PolyPal/">Check it out</a> 
+            <a target="_blank" href="https://flukeout.github.io/PolyPal/"
+              >Check it out</a
+            >
             <span class="divider">&middot;</span>
-            <a target="_blank"  href="https://www.youtube.com/watch?v=tkd6rHTtUnE">Watch a demo</a>
+            <a
+              target="_blank"
+              href="https://www.youtube.com/watch?v=tkd6rHTtUnE"
+              >Watch a demo</a
+            >
             <span class="divider">&middot;</span>
-            <a target="_blank" href="https://github.com/flukeout/PolyPal">GitHub</a>
+            <a target="_blank" href="https://github.com/flukeout/PolyPal"
+              >GitHub</a
+            >
           </div>
         </div>
 
         <div class="project external">
-          <a target="_blank" class="thumbnail activestate" href="https://platform.activestate.com" title="Check out the ActiveState Platform">
+          <a
+            target="_blank"
+            class="thumbnail activestate"
+            href="https://platform.activestate.com"
+            title="Check out the ActiveState Platform"
+          >
             <div class="nav-helper">
               <span class="label">Check it out</span>
             </div>
           </a>
           <h3 class="title">ActiveState Platform</h3>
           <span class="type">Work Project &middot; ActiveState</span>
-          <p class="description">A SaaS platform for building customized open-source language runtimes.</p>
+          <p class="description">
+            A SaaS platform for building customized open-source language
+            runtimes.
+          </p>
           <div class="links">
             <a target="_blank" href="https://platform.activestate.com">
               Check it out
@@ -129,50 +264,70 @@
           </div>
         </div>
 
-      </section>
-
-      <h2><span>Fun Stuff</span></h2>
-
-      <section class="projects list-mode">
-        <div class="project external">
-          <a class="thumbnail goodbye" target="_blank" href="http://flukeout.com/bye-cassie/">
+        <div class="project internal">
+          <a
+            href="onscreen.html"
+            class="thumbnail onscreen"
+            title="Find out more about the OnScreen project"
+          >
             <div class="nav-helper">
-              <span class="label">Check it out</span>
+              <span class="label">Find out more</span>
             </div>
           </a>
-          <h3 class="title">Bye, Cassie!</h3>
-          <span class="type">Fun Work Project</span>
-          <p class="description">An interactive going away card for our colleague, Cassie.</p>
+          <h3 class="title">OnScreen</h3>
+          <span class="type">Work Project &middot; Vibes Media</span>
+          <p class="description">
+            Web-based interactive slideshow builder and player for use in venues
+            and on TV.
+          </p>
           <div class="links">
-            <a target="_blank" href="http://flukeout.com/bye-cassie/">Say good-bye</a>
+            <a href="onscreen.html">Find out more</a>
           </div>
         </div>
 
         <div class="project external">
-          <a class="thumbnail pixelracer" target="_blank" href="https://flukeout.github.io/pixeldrift/">
+          <a
+            class="thumbnail pixelracer"
+            target="_blank"
+            href="https://flukeout.github.io/pixeldrift/"
+          >
             <div class="nav-helper">
               <span class="label">Check it out</span>
             </div>
           </a>
           <h3 class="title">Pixel Drift Club</h3>
           <span class="type">Personal Project</span>
-          <p class="description">Race your own ghost & compete on the global leaderboard.</p>
+          <p class="description">
+            Race your own ghost & compete on the global leaderboard.
+          </p>
           <div class="links">
-            <a target="_blank" href="https://flukeout.github.io/pixeldrift/">Take the wheel</a>
+            <a target="_blank" href="https://flukeout.github.io/pixeldrift/"
+              >Take the wheel</a
+            >
           </div>
         </div>
 
         <div class="project external">
-          <a class="thumbnail typer" target="_blank" href="http://flukeout.com/examples/typer/">
+          <a
+            class="thumbnail modern-perl"
+            target="_blank"
+            href="https://perl532.activestate.com/"
+            title="Check out the Perl Microsite"
+          >
             <div class="nav-helper">
               <span class="label">Check it out</span>
             </div>
           </a>
-          <h3 class="title">Alphabet Race</h3>
-          <span class="type">Personal Project</span>
-          <p class="description">Type the alphabet as fast as you can.</p>
+          <h3 class="title">Perl Microsite</h3>
+          <span class="type">Work Project &middot; ActiveState</span>
+          <p class="description">
+            A microsite celebrating the release of Perl 5.32 on the ActiveState
+            Platform, brought to life with fun CSS-driven animations.
+          </p>
           <div class="links">
-            <a target="_blank" href="http://flukeout.com/examples/typer/">Test yourself</a>
+            <a target="_blank" href="https://perl532.activestate.com/"
+              >Check it out</a
+            >
           </div>
         </div>
       </section>
@@ -181,34 +336,42 @@
 
       <div class="illustrations">
         <img
-          src="images/illustrations/hey-buds.png" 
+          src="images/illustrations/hey-buds.png"
           alt="Illustration of an iPod and headphones greeting each other."
           caption="The main thing to note about this one is that George Takei posted it on his Facebook wall."
         />
 
         <img
-          src="images/illustrations/shield.png" 
-          alt="Illustration of a shield and assorted fantasy items." 
-          caption="Logo to commemorate a fun-filled trip that was screen-printed onto a bandana." 
+          thumbnail
+          class="white-bg"
+          src="images/illustrations/elves-python-tank.png"
+          alt="Illustration of a friendly blue character with a laptop beside a locked terrarium holding a green python and a stack of boxes."
+          caption="A series of whimsical illustrations for ActiveState's Python product line."
         />
 
-        <img 
-          src="images/illustrations/eatarama_logo.jpg" 
+        <img
+          src="images/illustrations/shield.png"
+          alt="Illustration of a shield and assorted fantasy items."
+          caption="Logo to commemorate a fun-filled trip that was screen-printed onto a bandana."
+        />
+
+        <img
+          src="images/illustrations/eatarama_logo.jpg"
           alt="Illustration of a Vegas-style sign with the words Eat-a-Rama."
           caption="Logo for a social restaurant review website."
         />
 
-        <img 
+        <img
           class="transparent"
-          src="images/illustrations/taco-fox-circle.png" 
-          alt="Illustration of a Fox in a Taco with a Mozilla flag."
+          src="images/illustrations/taco-fox-circle.png"
+          alt="Illustration of a fox in a taco with a Mozilla flag."
           caption="A sticker for a Mozilla Foundation event in Austin, Texas where breakfast tacos are popular."
         />
 
-        <img 
+        <img
           class="white-bg"
-          src="images/illustrations/whack-a-mole.jpeg" 
-          alt="Illustration of a character playing whack-a-mole with Email."
+          src="images/illustrations/whack-a-mole.jpeg"
+          alt="Illustration of a character playing whack-a-mole with email."
           caption="Part of a series of illustrations related to onboarding at the Mozilla Foundation. Expect lots of emails!"
         />
 
@@ -227,13 +390,13 @@
         />
 
         <img
-          src="images/illustrations/takeshi-kitano-thumbnail.png" 
+          src="images/illustrations/takeshi-kitano-thumbnail.png"
           alt="Illustration of a portrait of actor Takeshi Kitano."
           caption="Portrait of actor Takeshi Kitano, drawn with pencils."
         />
 
         <img
-          src="images/illustrations/vibes-dodgeball.png" 
+          src="images/illustrations/vibes-dodgeball.png"
           alt="Illustration of a mobile phone playing dodgeball."
           caption="Made for t-shirts used by the dodgeball team at Vibes."
         />
@@ -250,113 +413,263 @@
           alt="Illustration of a person sitting at a computer screen that has a giant eye."
           caption="Created for use alongside the Mozilla Foundation's content about online privacy."
         />
-      </div>
 
-      <div class="image-viewer">
-        <a title="View the next image" class="previous viewer-nav">&larr;</a>
-        <a title="View the previous image" class="next viewer-nav">&rarr;</a>
-        <a title="Close the image viewer" class="close-viewer">&times;</a>
-        
-        <div class="image-wrapper">
-          <img />
-          <p class="caption"></p>
-        </div>
+        <img
+          thumbnail
+          full-with-border
+          src="images/illustrations/diagrams.png"
+          alt="Four diagram illustrations on a dark purple background, showing green and pink cubes as software components flowing through security checks, dependency trees and deployments to laptops."
+          caption="A selection of illustrations that accompanied descriptios of ActiveState's security features."
+        />
       </div>
 
       <h2><span>Jobs</span></h2>
 
       <div class="job">
-        <h3 class="role">Head of UX at <a target="_blank" href="https://activestate.com">ActiveState</a></h3>
-        <div class="time">My current role &middot; Started January 2018</div>
+        <div class="job-header">
+          <div class="job-icon activestate">
+            <img src="images/logos/logo-activestate.svg" alt="" />
+          </div>
+          <div class="job-heading">
+            <h3 class="role">
+              UX Team Lead at
+              <a target="_blank" href="https://activestate.com">ActiveState</a>
+            </h3>
+            <div class="time">
+              <img class="time-icon" src="images/icons/calendar.svg" alt="" />
+              Almost 9 years &middot; January 2018 &rarr; October 2026
+            </div>
+          </div>
+        </div>
         <div class="description">
           <p>
-            I joined ActiveState to help build the <a target="_blank" href="https://platform.activestate.com">ActiveState Platform</a>, which turns ActiveState's core business of building custom language distributions into a self-serve offering that can reach a much wider audience. I've been involved in the design, planning and implementation of the Platform from day one and perform a wide variety of tasks in my day to day work, like&hellip;
+            I was involved in the planning, design, front-end implementation,
+            release and testing of all new user-facing features and products
+            that we shipped during my time there. The majority of my time was
+            spent working on the
+            <a target="_blank" href="https://platform.activestate.com"
+              >ActiveState Platform</a
+            >, a SaaS offering that enables organizations to manage and secure
+            their open source languages and components.
           </p>
+          <p>
+            I spent a lot of my time in this role on implementing the front-end
+            layer of our products and collaborated closely with our Engineering
+            team to ensure that the API and data structures they were producing
+            met the needs of functionality we wanted to provide users.
+          </p>
+
+          <h4>How I spent my time&hellip;</h4>
+
           <ul>
-            <li>Working with various project managers to plan and design new Platform features</li>
-            <li>Adapting the Platform to user feedback and site metrics</li>
-            <li>Wireframing and prototyping new features</li>
-            <li>Assisting the Front-end Team with implementation</li>
-            <li>Planning and scheduling work within 2-week sprints with the Front-end Team</li>
-            <li>Finding, filing and fixing many, many, many bugs</li>
+            <li>
+              Planned, coordinated and scheduled the UX Team activities to meet
+              a wide range of needs within the organization
+            </li>
+            <li>
+              Mentored UX designers, providing feedback on process, design and
+              how to work effectively with our Engineering team
+            </li>
+            <li>
+              Created interactive wireframes and prototypes to evaluate and
+              validate new features and product ideas
+            </li>
+            <li>
+              Front-end implementation on all of our products using Elm,
+              JavaScript, React, HTML & CSS&mdash;both hand-coded and eventually
+              AI-assisted
+            </li>
+            <li>
+              Collaborated closely with Engineering to define data structures
+              and API payloads to align with product needs
+            </li>
+            <li>
+              Co-led discovery research interviews and synthesized findings for
+              cross-org dissemination and to inform product design decisions
+            </li>
+            <li>
+              Created &amp; led usability testing sessions and translated
+              findings into actionable plans &amp; improvements
+            </li>
+            <li>Coordinating release and testing of new features & products</li>
+            <li>
+              Created illustrations, diagrams and PDFs to support the Marketing
+              and Sales Teams
+            </li>
+            <li>
+              Worked with our Marketing team to define and implement product
+              analytics and perform A/B performance testing of features
+            </li>
+            <li>
+              Coordinated with the Customer Success team to gather feedback and
+              requirements for new features and product improvements
+            </li>
           </ul>
-        </div>
-      </div>
 
-      <div class="job">
-        <h3 class="role">Coding Design Engineer at <a href="https://www.mozilla.org/en-US/foundation/">The Mozilla Foundation</a></h3>
-        <div class="time">About 4 years &middot; September 2013 &rarr; December 2017 </div>
-        <div class="description">
           <p>
-            As a member of the design team, I was involved in all aspects of the design process, including research, brainstorming, wireframing, prototyping and writing front-end code. I've also assisted with international user research trips and helped coordinate the Web Literacy floor at the 2017 edition of the <a href="https://mozillafestival.org/">Mozilla Festival</a>.
-          </p>
-          <p>
-            Most of my time was focused on building tools that help people be creative on the web. My best work was on the relaunch of <a href="thimble.html">Thimble</a>, a web-based code editor. I was responsible for all of Thimble's design and UX and also created many of the starter projects featured on the home page. Like all my work here, Thimble was open-source, and I've helped many contributors from around the world add features and fix bugs. Oh, and I was also first to get all of the support emails.
+            In addition to my main UX Team Lead role I also acted as a
+            <strong>Front-end Team Lead</strong> and finished my tenure as a
+            <strong>Lead Software Engineer</strong>.
           </p>
         </div>
       </div>
 
       <div class="job">
-        <h3 class="role">UX Designer at <a href="https://www.vibes.com/">Vibes</a></h3>
-        <div class="time">Almost 3 years &middot; January 2010 &rarr; October 2013</div>
+        <div class="job-header">
+          <div class="job-icon mozilla">
+            <img src="images/logos/logo-mozilla-foundation.svg" alt="" />
+          </div>
+          <div class="job-heading">
+            <h3 class="role">
+              Coding Design Engineer at
+              <a href="https://www.mozilla.org/en-US/foundation/"
+                >The Mozilla Foundation</a
+              >
+            </h3>
+            <div class="time">
+              <img class="time-icon" src="images/icons/calendar.svg" alt="" />
+              About 4 years &middot; September 2013 &rarr; December 2017
+            </div>
+          </div>
+        </div>
         <div class="description">
           <p>
-            I helped design, implement and test a wide variety of interfaces in our web-based mobile marketing platform. I was involved with all aspects of our design process, from initial concept sketches to markup and front-end code.
+            As a member of the design team, I was involved in all aspects of the
+            design process, including research, brainstorming, wireframing,
+            prototyping and writing front-end code. I've also assisted with
+            international user research trips and helped coordinate the Web
+            Literacy floor at the 2017 edition of the
+            <a href="https://mozillafestival.org/">Mozilla Festival</a>.
           </p>
           <p>
-            I was also involved in a variety of UX activities, my favorite being user observation sessions where we watched and recorded users attempt to complete common tasks within our platform. We summarized the findings and prioritized those improvements which had the greatest impact for our users.
+            Most of my time was focused on building tools that help people be
+            creative on the web. My best work was on the relaunch of
+            <a href="thimble.html">Thimble</a>, a web-based code editor. I was
+            responsible for all of Thimble's design and UX and also created many
+            of the starter projects featured on the home page. Like all my work
+            here, Thimble was open-source, and I've helped many contributors
+            from around the world add features and fix bugs. Oh, and I was also
+            first to get all of the support emails.
+          </p>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="job-header">
+          <div class="job-icon vibes">
+            <img src="images/logos/logo-vibes.svg" alt="" />
+          </div>
+          <div class="job-heading">
+            <h3 class="role">
+              UX Designer at <a href="https://www.vibes.com/">Vibes</a>
+            </h3>
+            <div class="time">
+              <img class="time-icon" src="images/icons/calendar.svg" alt="" />
+              Almost 3 years &middot; January 2010 &rarr; October 2013
+            </div>
+          </div>
+        </div>
+        <div class="description">
+          <p>
+            I helped design, implement and test a wide variety of interfaces in
+            our web-based mobile marketing platform. I was involved with all
+            aspects of our design process, from initial concept sketches to
+            markup and front-end code.
+          </p>
+          <p>
+            I was also involved in a variety of UX activities, my favorite being
+            user observation sessions where we watched and recorded users
+            attempt to complete common tasks within our platform. We summarized
+            the findings and prioritized those improvements which had the
+            greatest impact for our users.
           </p>
           <h4>Things I made there&hellip;</h4>
           <ul>
-            <li><a href="https://www.youtube.com/watch?v=CO9H0IbLaXg">Mobile Page Builder (Watch a Demo)</a></li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=CO9H0IbLaXg"
+                >Mobile Page Builder (Watch a Demo)</a
+              >
+            </li>
             <li><a href="onscreen.html">On-Screen Platform</a></li>
           </ul>
         </div>
       </div>
 
       <div class="job">
-        <h3 class="role">Lead Graphic &amp; Web Designer, Co-founder at Zeep Mobile</h3>
-        <div class="time">About 1.5 years &middot; September 2008 &rarr; Feb 2010 </div>
+        <div class="job-header">
+          <div class="job-icon zeep">
+            <img src="images/logos/logo-zeep.svg" alt="" />
+          </div>
+          <div class="job-heading">
+            <h3 class="role">
+              Lead Graphic &amp; Web Designer, Co-founder at Zeep Mobile
+            </h3>
+            <div class="time">
+              <img class="time-icon" src="images/icons/calendar.svg" alt="" />
+              About 1.5 years &middot; September 2008 &rarr; Feb 2010
+            </div>
+          </div>
+        </div>
         <div class="description">
           <p>
-            This was our small start-up focused on allowing developers to add SMS functionality to their websites. I was in charge of everything visual including our branding, business cards, websites and white papers. I also managed our online advertising campaigns and created landing pages to attract new clients.
+            This was our small start-up focused on allowing developers to add
+            SMS functionality to their websites. I was in charge of everything
+            visual including our branding, business cards, websites and white
+            papers. I also managed our online advertising campaigns and created
+            landing pages to attract new clients.
           </p>
-          <h4>Things I made there&hellip;</h4>
+          <!-- <h4>Things I made there&hellip;</h4>
           <ul>
-            <li><a href="http://flukeout.com/zeep-media/">Zeep Media Website &amp; Branding</a></li>
-            <li><a href="http://flukeout.com/zeep-mobile-website/">Zeep Mobile Website</a></li>
-            <li><a href="http://flukeout.com/zeep-mobile-business-cards/">Zeep Business Cards</a></li>
-          </ul>
+            <li>
+              <a href="http://flukeout.com/zeep-media/"
+                >Zeep Media Website &amp; Branding</a
+              >
+            </li>
+            <li>
+              <a href="http://flukeout.com/zeep-mobile-website/"
+                >Zeep Mobile Website</a
+              >
+            </li>
+            <li>
+              <a href="http://flukeout.com/zeep-mobile-business-cards/"
+                >Zeep Business Cards</a
+              >
+            </li>
+          </ul> -->
         </div>
       </div>
 
       <div class="job">
-        <h3 class="role">Graphic &amp; Web Designer at <a href="https://www.activestate.com/">ActiveState</a></h3>
-        <div class="time">About 2.5 years &middot; Jan 2006 &rarr; Aug 2008 </div>
-        <div class="description">
-          <p>
-            In my second job, as the sole designer at the company for most of my time there, I was involved in a wide range of activities. My biggest contribution was redesigning the company website and overhauling the UX of the online shopping process. In addition to maintaining and updating all of the web properties, I also designed all other print materials like business cards, letterhead, T-shirts, conference banners and magazine ads.
-          </p>
-          <p>Before I left, I was also a part of the company's Social Networking Team, leading the design efforts for two (now defunct) Facebook apps&hellip;
-          <p>
-          <ul>
-            <li><a href="http://flukeout.com/up4-scheduling-app/">Up4 Facebook App</a></li>
-            <li><a href="http://flukeout.com/eat-a-rama-logo/">Eat-a-Rama Facebook App</a></li>
-          </ul>
+        <div class="job-header">
+          <div class="job-icon activestate">
+            <img src="images/logos/logo-activestate.svg" alt="" />
+          </div>
+          <div class="job-heading">
+            <h3 class="role">
+              Graphic &amp; Web Designer at
+              <a href="https://www.activestate.com/">ActiveState</a>
+            </h3>
+            <div class="time">
+              <img class="time-icon" src="images/icons/calendar.svg" alt="" />
+              About 2.5 years &middot; Jan 2006 &rarr; Aug 2008
+            </div>
+          </div>
         </div>
-      </div>
-
-      <div class="job">
-        <h3 class="role">Web Interface Designer at <a target="_blank" href="https://bestbuy.ca">Best Buy</a></h3>
-        <div class="time">1 year &middot; Jan 2006 &rarr; Dec 2006</div>
         <div class="description">
           <p>
-            This was my first real job in the industry and it was a really great place to start. Most of my work focused on creating promotional web pages and microsites that lived within the Future Shop website. I also had a lot of fun creating flash animations to promote the launches of the XBOX 360, Sony PSP and Sirius Satellite Radio. Additionally, I updated the Future Shop homepage with the newest specials on a weekly basis, a role known only as "Banner Duty". Sadly, not much of this work remains.
+            In my second job, as the sole designer at the company for most of my
+            time there, I was involved in a wide range of activities. My biggest
+            contribution was redesigning the company website and overhauling the
+            UX of the online shopping process. In addition to maintaining and
+            updating all of the web properties, I also designed all other print
+            materials like business cards, letterhead, T-shirts, conference
+            banners and magazine ads.
           </p>
-          <h4>Things I made there&hellip;</h4>
-          <ul>
-            <li><a href="http://flukeout.com/flash-banners/">Promotional Flash Animations</a> (Flash Player Required)</li>
-          </ul>
+          <p>
+            Before I left, I was also a part of the company's Social Networking
+            Team, leading the design efforts for two (now defunct) Facebook
+            apps.
+          </p>
         </div>
       </div>
 
@@ -365,17 +678,32 @@
       <h2><span>Education</span></h2>
 
       <div class="job">
-        <h3 class="role">Bachelors in Communication from <a href="https://www.sfu.ca/">Simon Fraser University</a></h3>
+        <h3 class="role">
+          Bachelor's in Communication from
+          <a href="https://www.sfu.ca/">Simon Fraser University</a>
+        </h3>
         <div class="time">Graduated in 2004</div>
         <div class="description">
           <p>
-            Completed a Co-op degree, which included two 8-month work terms: the first as a Technical Writer at Future Shop and the second as an English Teacher in Nagoya, Japan.
+            Completed a Co-op degree, which included two 8-month work terms: the
+            first as a Technical Writer at Future Shop and the second as an
+            English Teacher in Nagoya, Japan.
           </p>
-        </ul>
         </div>
       </div>
 
       <a class="top-link" href="#">&uarr; Top</a>
+    </div>
+
+    <div class="image-viewer">
+      <a title="View the previous image" class="previous viewer-nav">&larr;</a>
+      <a title="View the next image" class="next viewer-nav">&rarr;</a>
+      <a title="Close the image viewer" class="close-viewer">&times;</a>
+
+      <div class="image-wrapper">
+        <img />
+        <p class="caption"></p>
+      </div>
     </div>
   </body>
 </html>

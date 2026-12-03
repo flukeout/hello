@@ -144,6 +144,7 @@ const showImage = el => {
     viewerEls.viewerImageEl.setAttribute("src", newSrc);
     viewerEls.viewerImageEl.setAttribute("alt", newAlt);
     viewerEls.viewerCaptionEl.innerText = newCaption;
+    viewerEls.viewerImageEl.classList.toggle("with-border", el.hasAttribute("full-with-border"));
 
     el.classList.add("selected");
 }
