@@ -1,5 +1,5 @@
-@import url('https://fonts.googleapis.com/css?family=Merriweather:400,700');
-@import url('https://fonts.googleapis.com/css?family=Lato:400,600');
+@import url("https://fonts.googleapis.com/css?family=Merriweather:400,700");
+@import url("https://fonts.googleapis.com/css?family=Lato:400,600");
 
 body {
   background-color: #f7f6f5;
@@ -19,25 +19,24 @@ body {
 
 p {
   margin: 0 0 20px 0;
-  color: rgba(0,0,0,.5);
+  color: rgba(0, 0, 0, 0.5);
   line-height: 145%;
 }
 
 p strong {
-    color: #555;
+  color: #555;
 }
-
 
 ul {
   list-style-type: disc;
   margin: 0 0 30px 0;
   padding-left: 0;
-  color: rgba(0,0,0,.5);
+  color: rgba(0, 0, 0, 0.5);
 }
 
 .links .divider {
   margin: 0 5px;
-  color: rgba(0,0,0,.2);
+  color: rgba(0, 0, 0, 0.2);
   font-weight: bold;
 }
 
@@ -81,13 +80,15 @@ ul li {
   background-position: 47.5% 55%;
   background-repeat: no-repeat;
   background-blend-mode: luminosity;
-  opacity: .6;
+  opacity: 0.6;
   transform: rotate(3deg);
   position: relative;
   top: 5px;
 }
 
-h1 ,h2, h3 {
+h1,
+h2,
+h3 {
   font-family: "Merriweather", serif;
 }
 
@@ -131,7 +132,7 @@ hr {
 .job {
   margin: 40px 0;
   padding-top: 30px;
-  border-top: solid 3px rgba(0,0,0,.1);
+  border-top: solid 3px rgba(0, 0, 0, 0.1);
 }
 
 h2 + .job {
@@ -150,7 +151,7 @@ h2 + .job {
   width: 60px;
   height: 60px;
   background: white;
-  outline: solid 1px rgba(0,0,0,.08);
+  outline: solid 1px rgba(0, 0, 0, 0.08);
   outline-offset: -1px;
   border-radius: 8px;
   overflow: hidden;
@@ -187,7 +188,7 @@ h2 + .job {
 }
 
 .job .time {
-  color: rgba(0,0,0,.4);
+  color: rgba(0, 0, 0, 0.4);
 }
 
 .job .time-icon {
@@ -302,7 +303,7 @@ a:not(.thumbnail):not(.close-viewer):hover {
   background-repeat: no-repeat;
   position: relative;
   overflow: hidden;
-  transition: transform .25s ease-in-out;
+  transition: transform 0.25s ease-in-out;
 }
 
 .project .thumbnail:hover {
@@ -333,7 +334,7 @@ a:not(.thumbnail):not(.close-viewer):hover {
 .project .thumbnail .nav-helper {
   position: absolute;
   color: white;
-  text-shadow: 0 0 2px rgba(0,0,0,1);
+  text-shadow: 0 0 2px rgba(0, 0, 0, 1);
   border-radius: 4px;
   top: 0;
   left: 0;
@@ -341,15 +342,15 @@ a:not(.thumbnail):not(.close-viewer):hover {
   width: 100%;
   height: 100%;
   opacity: 0;
-  background: rgba(0,0,0,.65);
+  background: rgba(0, 0, 0, 0.65);
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: opacity .1s ease-out;
+  transition: opacity 0.1s ease-out;
 }
 
 .project .type {
-  opacity: .4;
+  opacity: 0.4;
   font-size: 14px;
   font-weight: bold;
 }
@@ -364,7 +365,7 @@ a:not(.thumbnail):not(.close-viewer):hover {
 
 .thumbnail.thimble {
   background-image: url("../images/project-thumbnails/thimble.png");
-  background-color: #2D9961;
+  background-color: #2d9961;
   color: white;
   background-size: cover;
   background-position: top-left;
@@ -387,14 +388,14 @@ a:not(.thumbnail):not(.close-viewer):hover {
 
 .thumbnail.css-diner {
   background-image: url(../images/project-thumbnails/css-diner.png);
-  background-color: #2E2A23;
+  background-color: #2e2a23;
   background-size: cover;
   background-position: center;
 }
 
 .thumbnail.paddle-force {
   background-image: url(../images/project-thumbnails/paddle-force-cover.png);
-  background-color: #AE4C9A;
+  background-color: #ae4c9a;
   background-size: cover;
   background-position: top;
 }
@@ -417,14 +418,14 @@ a:not(.thumbnail):not(.close-viewer):hover {
 
 .thumbnail.activestate {
   background-image: url(../images/project-thumbnails/activestate.png);
-  background-color: #2479EB;
+  background-color: #2479eb;
   background-size: cover;
   background-position: top;
 }
 
 .thumbnail.image-catalog {
   background-image: url(../images/project-thumbnails/image-catalog.png);
-  background-color: #173B5E;
+  background-color: #173b5e;
   background-size: cover;
   border: solid 1px #f1ebe5;
   background-position: top;
@@ -432,7 +433,7 @@ a:not(.thumbnail):not(.close-viewer):hover {
 
 .thumbnail.activestate-component-catalog {
   background-image: url(../images/project-thumbnails/activestate-component-catalog.png);
-  background-color: #173B5E;
+  background-color: #173b5e;
   background-size: cover;
   background-position: top;
 }
@@ -445,14 +446,14 @@ a:not(.thumbnail):not(.close-viewer):hover {
 }
 
 .illustrations img {
-  background: #DDD;
+  background: #ddd;
   width: calc(25% - 20px);
   height: calc(25% - 20px);
   margin: 10px;
   box-sizing: border-box;
   border-radius: 2px;
   cursor: pointer;
-  transition: transform .1s ease-out;
+  transition: transform 0.1s ease-out;
   border-radius: 4px;
 }
 
