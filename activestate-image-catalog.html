@@ -1,0 +1,190 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Luke's Projects &rarr; Secure Container Image Catalog</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/project-page.css" />
+    <link rel="icon" href="images/favicon.png" />
+  </head>
+
+  <body>
+    <div class="page project-page">
+      <a href="index.html">&larr; Back</a>
+
+      <div class="heading">
+        <h1>Secure Container Image Catalog</h1>
+        <p class="project-type">
+          Work Project at
+          <a href="https://www.activestate.com/" target="_blank">ActiveState</a>
+        </p>
+      </div>
+
+      <p class="project-description">
+        A public catalog for browsing, comparing and testing ActiveState's
+        container images, which I took from initial prototype to production,
+        partnering with engineering on the data model and with marketing on
+        analytics.
+      </p>
+
+      <div class="wide-image-wrapper">
+        <img
+          alt="Secure Container Image Catalog home page: a search box above a grid of image cards such as base-dev, bash, busybox, git and go"
+          src="images/activestate-image-catalog/image-catalog-home.png"
+        />
+      </div>
+
+      <div class="two-columns">
+        <div class="column">
+          <p>
+            The Secure Container Image Catalog was a browsable catalog of the
+            secure, hardened container images ActiveState offered as part of its
+            Secure Container Images product. Its overall goal was to show that
+            ActiveState's images were more secure than their community
+            counterparts.
+          </p>
+
+          <p>
+            For selected images, a comparison view put the ActiveState image
+            side by side with its community equivalent across a variety of
+            categories. Users could examine the contents of each image, with a
+            full list of the components inside it, along with a history of the
+            vulnerabilities found and the remediations (VEX statements) applied
+            to it. They could also try the images out locally.
+          </p>
+
+          <h3>How it got built</h3>
+          <p>
+            The catalog was ActiveState's first user-facing product built with
+            AI assistance. It started life in Replit and was then brought in
+            house, where development continued with Claude Code. As the
+            organization's first foray into building a product with AI, it
+            helped shape how ActiveState adapted to AI-assisted development
+            going forward.
+          </p>
+
+          <p>
+            The catalog had no database of its own. Every image, component list,
+            vulnerability and README on the site was pulled live from
+            ActiveState's container registry and assembled in the browser. A
+            small server sat in between, holding the registry credentials so
+            they never reached the browser, and simply passed the data through.
+          </p>
+
+          <p>
+            The registry has no built-in place for things like a README or a
+            software bill of materials. So each image's extra information was
+            published alongside it as companion artifacts, all tagged to the
+            same build: a signed attestation containing the component list and
+            VEX advisories, a vulnerability scan that included the comparison
+            against the community image, and the README. When you opened an
+            image, the front end fetched these side by side, decoded each one
+            and sorted the results into tabs on the detail page.
+          </p>
+
+          <p>
+            Each image's README was written once for Docker Hub and reused
+            as-is. The catalog rewrote it on the fly, pointing the pull commands
+            at ActiveState's registry and swapping in a catalog-specific
+            introduction, so there was only ever one copy to maintain.
+          </p>
+
+          <p>
+            The app was built and packaged into a container with Bazel and
+            deployed to Kubernetes, with separate development, preview, staging
+            and production environments.
+          </p>
+
+          <h3>How it started</h3>
+          <p>
+            ActiveState was launching secure container images as a trial to test
+            market demand, but there was no way for potential customers to
+            browse them. There wasn't even a list to share; the images were just
+            something our Customer Success and Sales teams would mention on
+            calls.
+          </p>
+
+          <p>
+            We'd already built the images internally and were hosting them on a
+            Harbor registry, so I started investigating whether we could put a
+            lightweight front end on top of that registry and turn it into a
+            public portal. I dug through the APIs available within ActiveState
+            to see if I could stitch together enough information to show
+            vulnerability data alongside each image.
+          </p>
+
+          <p>
+            Once my prototype started showing promise, I looped in the
+            engineering team. Together we decided to make the Harbor registry
+            the single source of truth for everything the catalog displayed, and
+            worked out the data structures and methods for storing that data in
+            the registry.
+          </p>
+
+          <h3>Working with Marketing</h3>
+          <p>
+            Since the catalog was part of a trial, learning what prospects were
+            interested in mattered as much as the catalog itself. I collaborated
+            with the Marketing team to wire up analytics events that tracked
+            which images were most popular and what prospects were searching
+            for, giving the business a clearer picture of demand to inform which
+            images to prioritize next.
+          </p>
+
+          <p>
+            The catalog has since been taken down, but you can still browse a
+            snapshot of it on the
+            <a
+              href="https://web.archive.org/web/20260602100546/https://catalog.activestate.com/"
+              target="_blank"
+              >Wayback Machine</a
+            >.
+          </p>
+        </div>
+
+        <div class="column">
+          <h3>My Role</h3>
+          <ul>
+            <li>Concept &amp; Prototyping</li>
+            <li>UX &amp; Visual Design</li>
+            <li>Front-end Implementation</li>
+            <li>Data Modeling with Engineering</li>
+            <li>Analytics with Marketing</li>
+          </ul>
+
+          <h3>Tech &amp; Tools</h3>
+          <ul>
+            <li>React &amp; Vite</li>
+            <li>TanStack Query</li>
+            <li>Tailwind CSS &amp; shadcn/ui</li>
+            <li>Express &amp; TypeScript</li>
+            <li>Harbor Container Registry</li>
+            <li>Bazel</li>
+            <li>Kubernetes</li>
+            <li>Heap Analytics</li>
+            <li>Replit &amp; Claude Code</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2><span>Key Screens</span></h2>
+
+      <h3>Image Overview</h3>
+      <p>
+        The landing page for each image in the catalog. It gives a basic
+        overview of the image along with its vulnerability count and
+        instructions for pulling and using it.
+      </p>
+      <div class="wide-image-wrapper">
+        <img
+          alt="Secure Container Image Catalog - Image overview page for the Python image"
+          src="images/activestate-image-catalog/image-catalog-python-readme.png"
+        />
+      </div>
+
+      <a href="index.html">&larr; Back</a>
+    </div>
+  </body>
+</html>
