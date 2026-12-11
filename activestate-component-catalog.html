@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Luke's Projects &rarr; ActiveState Component Catalog</title>
+    <title>Luke's Projects &rarr; Secure Component Catalog</title>
     <link rel="stylesheet" href="css/reset.css" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/project-page.css" />
@@ -15,7 +15,7 @@
       <a href="index.html">&larr; Back</a>
 
       <div class="heading">
-        <h1>ActiveState Component Catalog</h1>
+        <h1>Secure Component Catalog</h1>
         <p class="project-type">
           Work Project at
           <a href="https://www.activestate.com/" target="_blank">ActiveState</a>
@@ -30,42 +30,57 @@
 
       <div class="wide-image-wrapper">
         <img
-          alt="ActiveState Component Catalog"
-          src="images/activestate-component-catalog/component-catalog-home.png"
+          alt="Secure Component Catalog"
+          src="images/activestate-component-catalog/secure-catalog-dashboard.png"
         />
       </div>
 
       <div class="two-columns">
         <div class="column">
           <p>
-            The ActiveState Component Catalog is the evolution of the
-            <a href="https://platform.activestate.com" target="_blank"
-              >ActiveState Platform</a
-            >, refining the product offering to better match the market feedback
-            the organization was receiving. It strips away much of the
-            complexity of the previous offering and is grounded in user research
-            that I co-led alongside a product manager I collaborated closely
-            with. It's a brand-new offering that ActiveState is rolling out to a
-            select group of customers, and is used as proof of value with
-            prospects. We're actively adding new features as we learn more.
+            The Secure Component Catalog was my most recent project at
+            ActiveState. I enjoyed working on it a lot because I got to
+            contribute to the entire lifecycle of the project from planning, to
+            research, to design, to front-end implementation and release.
           </p>
 
-          <h3>Initial Research Phase</h3>
           <p>
-            This initial phase was meant to give us a broad understanding of the
-            cybersecurity concerns of our prospective customers. We recruited a
-            broad set of participants for in-person interviews ranging from 30
-            to 60 minutes, spanning a variety of roles and personas that
-            interact with the cybersecurity space at their respective
-            organizations &mdash; from Developers to DevOps to CISOs, across a
-            wide range of industries. I drafted the interview questions and
-            format, and led many of the sessions. We collected our findings into
-            easy-to-query artifacts that could be used by others within the
-            organization. These findings were used to prioritize product
-            features and validate our product assumptions.
+            The Catalog is aimed at security-aware organizations that use open
+            source components in their day-to-day development and production
+            environments but do not want to spend time and resources on security
+            and vetting. The Catalog gives them a browsable inventory of what's
+            in use in their organization as well as evidence that the components
+            are secure and safe to use.
           </p>
 
-          <h3>How it got built</h3>
+          <h3>Discovery Research Phase</h3>
+          <p>
+            To better understand the opportunity for the Catalog, we
+            <strong>recruited and interviewed around 20 participants</strong>
+            across a wide range of roles from Developers to CISOs. We used a
+            standard series of questions as well as open discussion to learn
+            about their open source use and security concerns.
+          </p>
+          <p>
+            We collected the findings into a browsable resource that we and the
+            rest of the organization could use and I used the insights from the
+            research to guide the product direction and design.
+          </p>
+
+          <p>
+            We also incorporated feedback from our Customer Success and Sales
+            teams into the design process to keep the Catalog aligned with what
+            was resonating prospects and existing customers.
+          </p>
+          <h3>How the front-end got built</h3>
+          <p>
+            I began work on the project after some preliminary infrastrcture,
+            database and API work had been done by the Engineering team. As a
+            result,
+            <strong>I worked closely with the Engineering team</strong> to
+            ensure that the front end had access to the data it wanted, shaped
+            in a way that the front-end could consume.
+          </p>
           <p>
             I owned all of the front-end development, using AI tooling
             throughout to accelerate my work. From early in the process, I
@@ -73,24 +88,21 @@
             and data structures we were building against matched what the spec
             needed, evolving them together as requirements changed.
           </p>
-
-          <p>
-            We continually incorporate feedback from our Customer Success and
-            Sales teams into the design process to keep the Component Catalog
-            aligned with what prospects and customers actually need.
-          </p>
         </div>
 
         <div class="column">
           <h3>My Role</h3>
           <ul>
-            <li>User Research</li>
-            <li>Wireframing &amp; Prototyping</li>
-            <li>Front-end Implementation</li>
+            <li>Planning &amp; conducting user research</li>
+            <li>Wireframing &amp; prototyping</li>
+            <li>UX &amp; visual design</li>
+            <li>Front-end implementation</li>
+            <li>Coordinating testing &amp; initial launch</li>
           </ul>
 
           <h3>Tech &amp; Tools</h3>
           <ul>
+            <li>Claude Code &amp; Claude Design</li>
             <li>Next.js &amp; React</li>
             <li>Tailwind CSS</li>
             <li>Radix UI Components</li>
@@ -101,34 +113,80 @@
       </div>
 
       <h2>
-        <span>Key Screens</span>
+        <span>Additional Screens</span>
       </h2>
+
+      <h3>Available Catalogs List</h3>
+
+      <p>
+        An overview of the language ecosystems an organization has access to,
+        showing how many secured components each catalog offers and easy access
+        to language-specific setup instructions.
+      </p>
+
+      <div class="wide-image-wrapper light-image">
+        <img
+          alt="Secure Component Catalog - Curated Catalogs: cards for Java, JavaScript, Python, .NET, R, Rust and Shared Dependencies, each with an available component count and setup instructions"
+          src="images/activestate-component-catalog/secure-catalog-list.png"
+        />
+      </div>
 
       <h3>Component Detail View</h3>
 
       <p>
-        Drill into an individual container image to see its build metadata,
-        dependency tree and included packages at a glance.
+        For each available component, we chose to call out the security
+        characteristics that our research showed was important to our target
+        personas.
       </p>
 
-      <div class="wide-image-wrapper">
+      <div class="wide-image-wrapper light-image">
         <img
-          alt="ActiveState Component Catalog - Component Detail View"
-          src="images/activestate-component-catalog/component-detail-view.png"
+          alt="Secure Component Catalog - Component Detail View"
+          src="images/activestate-component-catalog/secure-catalog-component-details.png"
         />
       </div>
 
-      <h3>Vulnerability View</h3>
+      <h3>Component Dependencies</h3>
 
       <p>
-        Surface known vulnerabilities for a component with severity and
-        remediation guidance, so teams can quickly see what needs attention.
+        Since dependencies are a common attack vector in open source, we wanted
+        to make sure they were easy to inspect and assess. Because we could not
+        guarantee
       </p>
 
-      <div class="wide-image-wrapper">
+      <div class="wide-image-wrapper light-image">
         <img
-          alt="ActiveState Component Catalog - Vulnerability View"
-          src="images/activestate-component-catalog/component-catalog-home.png"
+          alt="Secure Component Catalog - Dependencies tab for matplotlib 3.8.2, listing dependencies such as contourpy, cycler, fonttools and numpy with their version requirements, matching versions and vulnerability counts"
+          src="images/activestate-component-catalog/secure-catalog-dependencies.png"
+        />
+      </div>
+
+      <h3>Security Feed</h3>
+
+      <p>
+        Feed of the vulnerabilities affecting components in an organization's
+        catalogs with an emphasis on the fixes provided by ActiveState.
+      </p>
+
+      <div class="wide-image-wrapper light-image">
+        <img
+          alt="Secure Component Catalog - Security Feed: counts of vulnerabilities fixed and with no fix available, severity filters, and a table of CVEs with their CVSS scores and affected components"
+          src="images/activestate-component-catalog/secure-catalog-security-feed.png"
+        />
+      </div>
+
+      <h3>Security Feed &rarr; Vulnerability Detail</h3>
+
+      <p>
+        Open any vulnerability to see its CVSS score, when it surfaced, which
+        components it affects, and the fixed versions already available in the
+        catalog.
+      </p>
+
+      <div class="wide-image-wrapper light-image">
+        <img
+          alt="Secure Component Catalog - Vulnerability detail panel for a critical CVE, showing its CVSS score and vector, affected Python packages, upstream fixes, fixed versions in the catalog and reference links"
+          src="images/activestate-component-catalog/secure-catalog-security-feed-detail.png"
         />
       </div>
 
