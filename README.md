@@ -1,8 +1,8 @@
-# Luke Pacholski: Portfolio
+# Hello, I'm Luke Pacholski
 
-Designer, researcher, coder & creative problem solver. I love applying a mix of creative and technical skills to create fun, attractive and intuitive experiences, and I'm at my best solving challenging problems with small, focused, cross-functional teams, taking projects from idea to prototype to shipped product.
+I'm a designer, researcher, coder & creative problem solver. I love applying a mix of creative and technical skills to create fun, attractive and intuitive experiences, and I'm at my best solving challenging problems with small, focused, cross-functional teams, taking projects from idea to prototype to shipped product.
 
-This repo is the source for my portfolio site: **[flukeout.github.io/hello](https://flukeout.github.io/hello/)**. You can also [download my resume](https://flukeout.github.io/hello/documents/Luke%20Pacholski%20-%20Resume.pdf).
+This repository is the source for my portfolio site: **[flukeout.github.io/hello](https://flukeout.github.io/hello/)**. You can also [download my resume](https://flukeout.github.io/hello/documents/luke-pacholski-resume-2027.pdf).
 
 ## Skills
 
@@ -13,13 +13,13 @@ This repo is the source for my portfolio site: **[flukeout.github.io/hello](http
 
 ## Work History
 
-| Role | Company | Dates |
-| --- | --- | --- |
-| UX Team Lead (also Front-end Team Lead, finishing as Lead Software Engineer) | ActiveState | Jan 2018 – Oct 2026 |
-| Coding Design Engineer | Mozilla Foundation | Sep 2013 – Dec 2017 |
-| UX Designer | Vibes | Jan 2010 – Oct 2013 |
-| Lead Graphic & Web Designer, Co-founder | Zeep Mobile | Sep 2008 – Feb 2010 |
-| Graphic & Web Designer | ActiveState | Jan 2006 – Aug 2008 |
+| Role                                                                         | Company            | Dates               |
+| ---------------------------------------------------------------------------- | ------------------ | ------------------- |
+| UX Team Lead (also Front-end Team Lead, finishing as Lead Software Engineer) | ActiveState        | Jan 2018 – Oct 2026 |
+| Coding Design Engineer                                                       | Mozilla Foundation | Sep 2013 – Dec 2017 |
+| UX Designer                                                                  | Vibes              | Jan 2010 – Oct 2013 |
+| Lead Graphic & Web Designer, Co-founder                                      | Zeep Mobile        | Sep 2008 – Feb 2010 |
+| Graphic & Web Designer                                                       | ActiveState        | Jan 2006 – Aug 2008 |
 
 **ActiveState (2018–2026):** planned, designed, built, tested and released every new user-facing feature and product, mostly on the ActiveState Platform. Led and mentored the UX team, co-led discovery research, ran usability testing, and worked closely with Engineering on APIs and data structures.
 

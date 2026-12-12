@@ -29,16 +29,33 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   document.addEventListener("mousemove", function (e) {
-    updateFace(e);
+    lastMouse = { x: e.clientX, y: e.clientY };
+    updateFace();
   });
+
+  // Scrolling moves the photo under a stationary cursor, so re-aim at the
+  // last known mouse position.
+  window.addEventListener(
+    "scroll",
+    function () {
+      updateFace();
+    },
+    { passive: true },
+  );
 });
 
-function updateFace(e) {
+let lastMouse = null;
+
+function updateFace() {
+  if (!lastMouse) {
+    return;
+  }
+
   let faceRect = faceEl.getBoundingClientRect();
   let faceSize = faceRect.width;
 
-  var deltaX = faceRect.x + faceSize / 2 - e.pageX;
-  var deltaY = faceRect.y + faceSize / 2 - e.pageY;
+  var deltaX = faceRect.x + faceSize / 2 - lastMouse.x;
+  var deltaY = faceRect.y + faceSize / 2 - lastMouse.y;
   var rad = Math.atan2(deltaX, deltaY);
   var angle = rad * (180 / Math.PI);
   var direction;
