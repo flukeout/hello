@@ -16,12 +16,23 @@
 
 .project-page .project-type {
   font-size: 18px;
-  color: rgba(0, 0, 0, 0.35);
-  font-weight: bold;
   font-family: "Lato";
   flex: 1;
   text-align: right;
-  margin: 0;
+  margin: 10px 0 0 0;
+  color: rgba(0, 0, 0, 0.35);
+}
+
+.project-page .project-type a {
+  color: inherit;
+  border-bottom: solid 2px rgba(0, 0, 0, 0.35);
+  padding-bottom: 1px;
+}
+
+.project-page .project-type a:hover {
+  border-bottom: solid 2px rgba(0, 0, 0, 0.6);
+  color: rgba(0, 0, 0, 0.6);
+  padding-bottom: 1px;
 }
 
 .project-page .project-description {
@@ -37,24 +48,16 @@
   font-size: 16px;
 }
 
-.project-page .project-type a {
-  color: inherit;
-  border-bottom: solid 2px rgba(0, 0, 0, 0.35);
-  padding-bottom: 1px;
-}
-
-.project-page .project-type a:hover {
-  border-bottom: solid 2px rgba(0, 0, 0, 0.6);
-  color: rgba(0, 0, 0, 0.6);
-  padding-bottom: 1px;
-}
-
 @media (max-width: 640px) {
   .project-page .heading {
     display: block;
   }
   .project-page .heading h1 {
     margin-bottom: 5px;
+  }
+
+  .project-page .project-type {
+    text-align: left;
   }
 }
 
