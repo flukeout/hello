@@ -1,0 +1,153 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Luke's Projects &rarr; Secure Container Image Catalog</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/project-page.css" />
+    <link rel="icon" href="../images/favicon.png" />
+  </head>
+
+  <body>
+    <div class="page project-page">
+      <a href="../index.html">&larr; Back</a>
+
+      <div class="heading">
+        <h1>Secure Container Image Catalog</h1>
+        <p class="project-type">
+          Work Project at
+          <a href="https://www.activestate.com/" target="_blank">ActiveState</a>
+        </p>
+      </div>
+
+      <p class="project-description">
+        A public catalog for browsing, comparing and testing ActiveState's
+        container images, which I took from initial prototype to production,
+        partnering with engineering on the data model and with marketing on
+        analytics.
+      </p>
+
+      <div class="wide-image-wrapper">
+        <img
+          alt="Secure Container Image Catalog home page: a search box above a grid of image cards such as base-dev, bash, busybox, git and go"
+          src="../images/activestate-image-catalog/image-catalog-home.png"
+        />
+      </div>
+
+      <div class="two-columns">
+        <div class="column">
+          <p>
+            The Secure Container Image Catalog was a browsable catalog of the
+            secure, hardened container images offered by ActiveState. I built it
+            because even though our Sales and Customer Success teams were
+            introducing the offering to prospects, they had no tangible way to
+            show what images we had to offer and what they contained. The
+            catalog solved this problem and also worked as a passive lead
+            generation mechanism as it was available publicly via our main
+            website.
+          </p>
+
+          <p>
+            It allowed people who were interested in the offering to view the
+            components and security characteristics of each image, as well as
+            see a comparison to the community edition, when possible.
+          </p>
+
+          <h3>How it got built</h3>
+          <p>
+            This project was ActiveState's first user-facing product that was
+            primarily developed with AI-assisted coding. I started it as a
+            Replit prototype that we eventually converted into a live product
+            with the help of the Engineering team.
+          </p>
+
+          <p>
+            Because we were already hosting our secure images in a
+            <a href="https://goharbor.io/" target="_bkank">Harbor</a>
+            registry, I looked into using it as a data source for the front end.
+            This would allow us to have a single source of truth and decrease
+            the risk of the catalog front-end falling out of sync with our
+            images, which were updated daily. Luckily, Harbor exposed enough API
+            endpoints to make most of this possible out of the box and I worked
+            closely with the Engineering team to figure out how to store and
+            access some of the custom data for the Vulnerabilities, VEX
+            Statements and Image Comparison views.
+          </p>
+
+          <h3>Working with Marketing</h3>
+          <p>
+            Since the catalog was part of a trial for the offering, learning
+            what prospects were interested in mattered as much as the catalog
+            itself. I collaborated with the Marketing team to wire up analytics
+            events that tracked which images were most popular and what
+            prospects were searching for, giving us a clearer picture of demand
+            to inform which images to prioritize next.
+          </p>
+
+          <p>
+            ActiveState did not end up pursuing this offering and the catalog
+            has been taken down, but you can still browse a snapshot of it on
+            the
+            <a
+              href="https://web.archive.org/web/20260602100546/https://catalog.activestate.com/"
+              target="_blank"
+              >Wayback Machine</a
+            >.
+          </p>
+        </div>
+
+        <div class="column">
+          <h3>My Role</h3>
+          <ul>
+            <li>Concept &amp; Prototyping</li>
+            <li>UX &amp; Visual Design</li>
+            <li>Front-end Implementation</li>
+            <li>Data Modeling with Engineering</li>
+            <li>Analytics with Marketing</li>
+          </ul>
+
+          <h3>Tech &amp; Tools</h3>
+          <ul>
+            <li>React &amp; Vite</li>
+            <li>Tailwind CSS &amp; shadcn/ui</li>
+            <li>Harbor Container Registry</li>
+            <li>Replit &amp; Claude Code</li>
+            <li>Heap Analytics</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2><span>Additional Screens</span></h2>
+
+      <h3>Image Overview</h3>
+      <p>
+        The landing page for each image in the catalog. It gives a basic
+        overview of the image along with its vulnerability count and
+        instructions for trying it out locally.
+      </p>
+      <div class="wide-image-wrapper">
+        <img
+          alt="Secure Container Image Catalog - Image overview page for the Python image"
+          src="../images/activestate-image-catalog/image-catalog-python-readme.png"
+        />
+      </div>
+
+      <h3>Security Comparison</h3>
+      <p>
+        When our image had a closely-related community counterpart, we offered
+        an up-to-date comparison against the community image that highlighted
+        the security benefits of using our image instead.
+      </p>
+      <div class="wide-image-wrapper">
+        <img
+          alt="Secure Container Image Catalog - Security comparison of the ActiveState Python image against the community Python image, showing vulnerabilities, SLA, image size, total components, update frequency and customization"
+          src="../images/activestate-image-catalog/image-catalog-python-comparison.png"
+        />
+      </div>
+
+      <a href="../index.html">&larr; Back</a>
+    </div>
+  </body>
+</html>
