@@ -2,7 +2,7 @@
 
 I'm a designer, researcher, coder & creative problem solver. I love applying a mix of creative and technical skills to create fun, attractive and intuitive experiences, and I'm at my best solving challenging problems with small, focused, cross-functional teams, taking projects from idea to prototype to shipped product.
 
-This repository is the source for my portfolio site: **[flukeout.github.io/hello](https://flukeout.github.io/hello/)**. You can also [download my resume](https://flukeout.github.io/hello/documents/luke-pacholski-resume-2027.pdf).
+This repository is the source for my portfolio site: **[flukeout.github.io/hello](https://flukeout.github.io/hello/)**. You can also [download my resume](https://flukeout.github.io/hello/documents/luke-pacholski-resume.pdf).
 
 ## Skills
 
