@@ -433,8 +433,8 @@ a:not(.thumbnail):not(.close-viewer):hover {
 .thumbnail.activestate-component-catalog {
   background-image: url(../images/project-thumbnails/activestate-component-catalog.png);
   background-color: #173b5e;
-  background-size: cover;
-  background-position: top;
+  background-size: 140%;
+  background-position: top left;
 }
 
 .illustrations {
